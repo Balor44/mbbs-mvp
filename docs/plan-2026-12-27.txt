@@ -1,0 +1,37 @@
+MBBS RETENTION PLATFORM - PLAN
+Balor direction 27 Dec 2026: all levels, extensive past questions more years better, 14-day free trial then paid, price decided when product is perfect.
+
+WHAT EXISTS ALREADY
+ReviseMed: West Africa medical student bank, past recalls, timed mocks, analytics, picture OSCE, free 50 questions/month students.
+Dr Drills / Achilles Drill: preclinical past questions 2016-2021 with solutions, 1000+ users in a month, 60+ subscriptions, over N500k revenue reported.
+MarkMD: AI from slides, question bank, flashcards, viva, OSCE, N1,000-N7,000/month.
+MedBank: lecture to flashcards/quizzes/podcast, spaced repetition, N4,999-N7,999/month.
+Testwiz: institution-specific MB banks + 3D anatomy.
+Conclusion: generic question bank will lose. Win on failure simulation + recovery + institution past-question frequency.
+
+DIFFERENTIATION
+1. Pass simulation: timed mock in real MB format by level/school, viva/OSCE stations, score by topic.
+2. Failure simulation: shows the exact topics that would fail you, resit timeline, what repeating costs, then a recovery plan day by day to pass. Nobody sells this.
+3. Retention engine: spaced repetition + active recall on every missed question, evidence-backed for medical students.
+4. Past-question frequency map: topics ranked by how often they appear across years/schools, study high-yield first.
+5. Academic tips tied to your weak topics, not generic blog posts.
+
+CONTENT SOURCES AND RIGHTS
+Online: CUMSA Part I compilation 2007-2011 theory, Knowt compilation 2007-2025, Achilles 2016-2021, Testwiz institution banks, Scribd/student association compilations per school.
+Rights rule: compilations belong to student associations/authors. Do not scrape and sell verbatim. Use them for topic frequency and format, write original questions modelled on topics, and recruit medical student contributors/validators per school with permission for real recalls.
+Extensive means: every level 100-600, preclinical + clinical, tagged school, year, topic, format MCQ/SNQ/essay/viva/OSCE.
+
+PRODUCT SHAPE
+Web app first, mobile-first, offline question packs, low data.
+Levels: 100, 200, 300 preclinical, 400, 500, 600 clinical.
+Modes: Daily retention queue, Practice by topic, Pass simulation, Failure simulation + recovery plan, Viva practice.
+Trial: 14 days full access, no card. Paid after, price later. Market range N1,000-N8,000/month.
+
+BUILD ORDER
+Phase 1 MVP: accounts, level/school picker, question bank seed 500 original questions across levels, practice mode, spaced repetition queue, one pass simulation, failure report.
+Phase 2: viva/OSCE, offline packs, contributor portal, frequency map.
+Phase 3: payments Paystack, trial enforcement, school partnerships.
+
+VALIDATION BEFORE FULL BUILD
+10 medical students across levels try MVP, measure daily return and mock score change.
+Recruit 2-3 medical student validators, questions checked against standard textbooks.
